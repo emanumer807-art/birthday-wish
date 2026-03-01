@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ultra Birthday Surprise 💙🎂</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+background:linear-gradient(135deg,#ffffff,#f0f8ff,#e6f2ff,#ffffff);
+font-family:'Segoe UI',sans-serif;
+text-align:center;
+overflow-x:hidden;
+color:#2c3e50;
+}
+
+.container{padding-top:60px;}
+
+button{
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#b3e5ff,#d6f0ff,#ffffff);
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+margin-top:20px;
+}
+button:hover{transform:scale(1.1);}
+
+.character{font-size:110px;}
+.jump{animation:jump 1s infinite;}
+@keyframes jump{
+0%{transform:translateY(0);}
+50%{transform:translateY(-25px);}
+100%{transform:translateY(0);}
+}
+
+.fly{
+position:absolute;
+font-size:70px;
+animation:fly 12s linear infinite;
+}
+@keyframes fly{
+0%{left:-10%;}
+100%{left:110%;}
+}
+
+.balloon{
+position:absolute;
+font-size:45px;
+animation:rise 9s linear infinite;
+}
+@keyframes rise{
+0%{bottom:-60px;}
+100%{bottom:110%;}
+}
+
+.confetti{
+position:absolute;
+width:8px;
+height:8px;
+animation:fall 5s linear infinite;
+}
+@keyframes fall{
+0%{top:-10px;}
+100%{top:100%;}
+}
+
+.firework{
+position:absolute;
+font-size:40px;
+animation:boom 1.5s infinite;
+}
+@keyframes boom{
+0%{transform:scale(0);}
+50%{transform:scale(1.5);}
+100%{transform:scale(0);}
+}
+
+.hidden{display:none;}
+
+.bigcat{
+font-size:180px;
+animation:jump 1.5s infinite;
+}
+
+.wishes{
+max-width:850px;
+margin:auto;
+line-height:1.8;
+font-size:16px;
+padding:20px;
+}
+
+.ending{
+font-size:32px;
+margin-top:40px;
+color:#0077cc;
+animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+from{text-shadow:0 0 10px #a6d9ff;}
+to{text-shadow:0 0 25px #3399ff;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="birthdayMusic" autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-happyrock.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<!-- Mute/Unmute Button -->
+<button onclick="toggleMusic()" style="position:fixed;top:20px;right:20px;padding:10px 20px;border-radius:20px;background:#b3e5ff;cursor:pointer;">Mute/Unmute 🎵</button>
+
+<script>
+function toggleMusic(){
+  var music = document.getElementById("birthdayMusic");
+  if(music.paused){ music.play(); }
+  else{ music.pause(); }
+}
+</script>
+
+<!-- Flying Animals -->
+<div class="fly" style="top:20%;">🐥</div>
+<div class="fly" style="top:40%;animation-delay:4s;">🐥</div>
+<div class="fly" style="top:60%;animation-delay:6s;">🦉</div>
+
+<!-- Balloons -->
+<div class="balloon" style="left:10%;">🎈</div>
+<div class="balloon" style="left:30%;animation-delay:2s;">🎈</div>
+<div class="balloon" style="left:50%;animation-delay:4s;">🎈</div>
+<div class="balloon" style="left:70%;animation-delay:1s;">🎈</div>
+<div class="balloon" style="left:90%;animation-delay:3s;">🎈</div>
+
+<!-- Confetti -->
+<script>
+for(let i=0;i<60;i++){
+let conf=document.createElement("div");
+conf.className="confetti";
+conf.style.left=Math.random()*100+"%";
+conf.style.background=["#3399ff","#99ddff","#66ccff","#ffffff"][Math.floor(Math.random()*4)];
+conf.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(conf);
+}
+</script>
+
+<div class="container">
+
+<!-- Monkey -->
+<div id="monkeySection">
+<div class="character jump">🐵</div>
+<h2>Click me for a special surprise 🎁💙</h2>
+<button onclick="showChick()">Click</button>
+</div>
+
+<!-- Chick -->
+<div id="chickSection" class="hidden">
+<div class="character jump">🐥</div>
+<h1 style="color:#0077cc;">HAPPY BIRTHDAY 🎂💙✨</h1>
+<button onclick="showOwl()">Next</button>
+</div>
+
+<!-- Owl Section with Wishes -->
+<div id="owlSection" class="hidden">
+<div class="character jump">🦉</div>
+<div class="wishes">
+
+🎉 Happy Birthday to an absolutely incredible person! 🎂💙<br>
+On this special day, I wish you endless happiness, success, strength, and peace.<br>
+May this new year of your life be filled with achievements, growth, and unforgettable memories.<br>
+Today is all about celebrating YOU and the amazing person you are.<br>
+May your birthday mark the beginning of your best year yet.<br><br>
+
+You are strong.<br>
+You are brave.<br>
+You are fearless.<br>
+You are confident.<br>
+You are powerful.<br>
+You are talented.<br>
+You are intelligent.<br>
+You are smart.<br>
+You are wise.<br>
+You are thoughtful.<br>
+You are kind.<br>
+You are loyal.<br>
+You are honest.<br>
+You are genuine.<br>
+You are rare.<br>
+You are inspiring.<br>
+You are motivating.<br>
+You are supportive.<br>
+You are protective.<br>
+You are respectful.<br>
+You are responsible.<br>
+You are focused.<br>
+You are determined.<br>
+You are unstoppable.<br>
+You are hardworking.<br>
+You are dedicated.<br>
+You are ambitious.<br>
+You are disciplined.<br>
+You are creative.<br>
+You are innovative.<br>
+You are energetic.<br>
+You are positive.<br>
+You are optimistic.<br>
+You are funny.<br>
+You are cool.<br>
+You are stylish.<br>
+You are unique.<br>
+You are unforgettable.<br>
+You are a blessing.<br>
+You are a source of strength.<br>
+You are someone people admire.<br>
+You are someone people respect.<br>
+You are someone who makes life better.<br>
+You are someone who brings light everywhere.<br>
+You are someone who never gives up.<br>
+You are someone who always stands tall.<br>
+You are someone who fights through challenges.<br>
+You are someone who keeps moving forward.<br>
+You are someone who deserves the world.<br><br>
+
+May your dreams come true.<br>
+May your goals become reality.<br>
+May your efforts turn into success.<br>
+May your struggles turn into strength.<br>
+May your failures turn into lessons.<br>
+May your victories multiply.<br>
+May your confidence grow every day.<br>
+May your happiness increase always.<br>
+May your smile shine brighter than ever.<br>
+May your heart stay pure and strong.<br>
+May your mind stay focused and calm.<br>
+May your future be bright and successful.<br>
+May your journey be meaningful.<br>
+May your path be clear.<br>
+May success follow you everywhere.<br>
+May opportunities find you.<br>
+May blessings surround you.<br>
+May peace stay with you.<br>
+May joy never leave you.<br>
+May health always protect you.<br>
+May wealth follow your hard work.<br>
+May respect follow your name.<br>
+May your name shine high.<br>
+May you rise above every challenge.<br>
+May you conquer every fear.<br>
+May you win every battle.<br>
+May you break every limit.<br>
+May you reach every height.<br><br>
+
+You deserve the best life.<br>
+You deserve true happiness.<br>
+You deserve real success.<br>
+You deserve endless respect.<br>
+You deserve genuine appreciation.<br>
+You deserve loyal friendships.<br>
+You deserve peaceful days.<br>
+You deserve proud moments.<br>
+You deserve celebrations like this.<br><br>
+
+Thank you for being such an important part of my life.<br>
+Thank you for your loyalty.<br>
+Thank you for your honesty.<br>
+Thank you for your strength.<br>
+Thank you for your support.<br>
+Thank you for always standing beside me.<br>
+Thank you for never giving up.<br>
+Thank you for being real.<br>
+
+Today we celebrate YOU 💙🔥🎉
+
+</div>
+
+<button onclick="showQuestion()">Next</button>
+</div>
+
+<!-- Question -->
+<div id="questionSection" class="hidden">
+<h2>Will you always be my best friend? 💙</h2>
+<button onclick="showCat()">Yes, Always 💙</button>
+</div>
+
+<!-- Cat -->
+<div id="catSection" class="hidden">
+<div class="bigcat">🐱💙</div>
+<h2>This is for you 💌</h2>
+<button onclick="showEnding()">Finish</button>
+</div>
+
+<!-- Ending -->
+<div id="endingSection" class="hidden">
+<div class="firework" style="top:30%; left:40%;">🎆</div>
+<div class="firework" style="top:50%; left:60%; animation-delay:1s;">🎇</div>
+<div class="ending">Bye Bye Tatatat 👋🎉💙</div>
+</div>
+
+</div>
+
+<script>
+function showChick(){
+monkeySection.classList.add("hidden");
+chickSection.classList.remove("hidden");
+}
+function showOwl(){
+chickSection.classList.add("hidden");
+owlSection.classList.remove("hidden");
+}
+function showQuestion(){
+owlSection.classList.add("hidden");
+questionSection.classList.remove("hidden");
+}
+function showCat(){
+questionSection.classList.add("hidden");
+catSection.classList.remove("hidden");
+}
+function showEnding(){
+catSection.classList.add("hidden");
+endingSection.classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
